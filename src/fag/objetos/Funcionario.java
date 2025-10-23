@@ -1,4 +1,4 @@
-package fag;
+package fag.objetos;
 
 public class Funcionario {
 	private String nome;

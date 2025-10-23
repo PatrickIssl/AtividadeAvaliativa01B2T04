@@ -1,4 +1,4 @@
-package fag;
+package fag.objetos;
 
 public class BicicletaAlugada {
 	private int horas;

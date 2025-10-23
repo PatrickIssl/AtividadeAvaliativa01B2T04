@@ -1,5 +1,16 @@
 package fag;
 
+import fag.objetos.BicicletaAlugada;
+import fag.objetos.ContaBancaria;
+import fag.objetos.ContaLuz;
+import fag.objetos.Filme;
+import fag.objetos.Funcionario;
+import fag.objetos.Musica;
+import fag.objetos.Pessoa;
+import fag.objetos.ProdutoEstoque;
+import fag.objetos.Retangulo;
+import fag.objetos.Temperatura;
+
 public class Main {
 	public static void main(String[] args) {
 		ContaBancaria contaB = new ContaBancaria("Ni", 1000);
